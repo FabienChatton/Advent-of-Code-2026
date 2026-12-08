@@ -12,14 +12,7 @@ public class p022 {
     private int numsVar;
 
     void main() throws IOException {
-        String input = "A is at 10606,13707\n" +
-                "B is +17,-161 from A\n" +
-                "C is -91,+60 from D\n" +
-                "E is at 10379,13888\n" +
-                "G is +0,-0 from H\n" +
-                "SHOVEL is between F and C\n" +
-                "F is at 9960,13817\n" +
-                "D is between E and B"; Files.readString(Path.of("./input"));
+        String input = Files.readString(Path.of("./input"));
 
         String[] lines = input.split("\n");
 
